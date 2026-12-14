@@ -1,0 +1,43 @@
+[project]
+name = "rovo"
+version = "0.1.0"
+description = "ROVO — AI-Powered FX Post-Trade Operations & Break-Resolution Copilot"
+requires-python = ">=3.12"
+dependencies = [
+    "httpx>=0.28.0",
+    "pydantic>=2.10.0",
+    "pydantic-settings>=2.7.0",
+    "python-dotenv>=1.0.1",
+    "duckdb>=1.1.0",
+    "sqlalchemy>=2.0.36",
+    "pyodbc>=5.2.0",
+    "qdrant-client>=1.12.0",
+    "fastembed>=0.4.2",
+    "google-genai>=1.0.0",
+    "groq>=0.13.0",
+    "openai>=1.58.0",
+    "langsmith>=0.2.0",
+    "langgraph>=0.2.50",
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.32.0",
+    "redis>=5.2.0",
+    "streamlit>=1.41.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3.0",
+    "ruff>=0.8.0",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+addopts = "--import-mode=importlib"
+pythonpath = [
+    "packages/shared/src",
+    "services/fx-ingest/src",
+    "services/fx-stp-api/src",
+]
+testpaths = ["services", "packages", "evals"]

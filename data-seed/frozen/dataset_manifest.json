@@ -1,0 +1,76 @@
+{
+  "counts": {
+    "agile_markets_trades": 100,
+    "currency_cutoffs_holidays": 15,
+    "fxdi_logs": 125,
+    "incident_tickets": 40,
+    "runbooks": 5,
+    "ssi_reference_versioned": 84,
+    "stp_errors": 25,
+    "swift_mt300_messages": 200
+  },
+  "sample_golden_breaks": [
+    {
+      "break_class": "SSI mismatch",
+      "counterparty_bic": "CITIUS33XXX",
+      "currency_pair": "USD/CHF",
+      "error_code": "ERR_SSI_001",
+      "external_agile_id": "AGL-2026-10076",
+      "swift_ref_in": "CPTY30000076",
+      "trade_id": "TRD-2026-0076"
+    },
+    {
+      "break_class": "cutoff miss",
+      "counterparty_bic": "SBCWGB21XXX",
+      "currency_pair": "EUR/USD",
+      "error_code": "ERR_CUTOFF_002",
+      "external_agile_id": "AGL-2026-10081",
+      "swift_ref_in": "CPTY30000081",
+      "trade_id": "TRD-2026-0081"
+    },
+    {
+      "break_class": "confirmation mismatch",
+      "counterparty_bic": "DEUTDEFFXXX",
+      "currency_pair": "EUR/JPY",
+      "error_code": "ERR_CONF_003",
+      "external_agile_id": "AGL-2026-10086",
+      "swift_ref_in": "CPTY30000086",
+      "trade_id": "TRD-2026-0086"
+    },
+    {
+      "break_class": "insufficient funds",
+      "counterparty_bic": "CHASUS33XXX",
+      "currency_pair": "USD/JPY",
+      "error_code": "ERR_LIQ_004",
+      "external_agile_id": "AGL-2026-10091",
+      "swift_ref_in": "CPTY30000091",
+      "trade_id": "TRD-2026-0091"
+    },
+    {
+      "break_class": "reference-data error",
+      "counterparty_bic": "MIDLGB22XXX",
+      "currency_pair": "EUR/USD",
+      "error_code": "ERR_REF_005",
+      "external_agile_id": "AGL-2026-10096",
+      "swift_ref_in": "CPTY30000096",
+      "trade_id": "TRD-2026-0096"
+    }
+  ],
+  "seed": 42,
+  "sha256_frozen": {
+    "agile_markets_trades.jsonl": "f1dd61fccf099836e4a5ef48ddd9113dcee9dd34adc7a2eae9b4922f0653ff98",
+    "currency_cutoffs_holidays.csv": "a74fb1d2b7ae1fd9b5da30a4d9e8bf15e38a80fd3146606e0f22aec3c7298f78",
+    "fxdi_logs.jsonl": "065ef69495e945f1eb67a42fbfe2c9d46032b643c4a47de2cf0e8cadeea74d31",
+    "incident_tickets.jsonl": "8c185188d78bdb2c03703fb28728d9259f78cbf4b49b7bf9583c3429e7e56473",
+    "ssi_reference_versioned.csv": "a2d54a207920e3a1faeb4604746eec1d9fc4c2fb5cf6124379950c42ea288d0e",
+    "stp_errors.jsonl": "23971023a2d99a6538961a61f3437cc9806a9b3ada7fd44ad14ff29c199d7561",
+    "swift_mt300_messages.jsonl": "5be660e4e0c74c6340e101cbe10700fb8c0722a77a32cc6e6858060e10b4b6c9"
+  },
+  "sha256_runbooks": {
+    "RB-001_ssi_mismatch.md": "d625cb7569babf4e920317437dce4bffabf5f2fb3cc1125ef71cd3b2e1a5078e",
+    "RB-002_cutoff_miss.md": "73cf780f258db23982d4759740761801b1d44c1230e163ad4c967aa5e57edb60",
+    "RB-003_confirmation_mismatch.md": "dbcf8938df725c3ca0704bb8c3915291354052b6f4220ed6c262b4bb39dcbd90",
+    "RB-004_insufficient_funds.md": "e28a0edf1c001245ad34b32f09c85732eda3d3a2e3037c378dc50361f10ab96b",
+    "RB-005_reference_data_error.md": "a674f5339e72876d1a00f9dc5f35748a1dad2e258dcdeb8d31a476df22a8c8ea"
+  }
+}

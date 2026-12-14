@@ -1,0 +1,58 @@
+{
+  "counterparties": {
+    "banks": [
+      {
+        "bic": "CHASUS33XXX",
+        "lei": "7H6GLXDRUGQFU57RNE97",
+        "name": "JPMorgan Chase Bank, National Association"
+      },
+      {
+        "bic": "DEUTDEFFXXX",
+        "lei": "7LTWFZYICNSX8D621K86",
+        "name": "DEUTSCHE BANK AKTIENGESELLSCHAFT"
+      },
+      {
+        "bic": "SBCWGB21XXX",
+        "lei": "BFM8T61CT2L1QCEMIK50",
+        "name": "UBS AG"
+      },
+      {
+        "bic": "CITIUS33XXX",
+        "lei": "E57ODZWZ7FF32TWEFA76",
+        "name": "Citibank, National Association"
+      },
+      {
+        "bic": "BARCGB22XXX",
+        "lei": "G5GSEF7VJP5I7OUK5573",
+        "name": "BARCLAYS BANK PLC"
+      },
+      {
+        "bic": "MIDLGB22XXX",
+        "lei": "MP6I5ZYZBEU3UXPYFY54",
+        "name": "HSBC BANK PLC"
+      }
+    ],
+    "row_count": 6,
+    "sha256": "c05e93b33fc88a4956cb9aa982c36f00096f398d6f100f673514c5da7f4f5394",
+    "source": "gleif-api-v1"
+  },
+  "fx_rates": {
+    "base": "EUR",
+    "date_range": [
+      "2026-10-01",
+      "2026-11-30"
+    ],
+    "provider": "ecb",
+    "quotes": [
+      "USD",
+      "GBP",
+      "JPY",
+      "CHF",
+      "CAD",
+      "AUD"
+    ],
+    "row_count": 258,
+    "sha256": "eba57dd9443e4730aea7647e40231cacaf4aece1f3b17017a685958c22bd4df5",
+    "trading_days": 43
+  }
+}

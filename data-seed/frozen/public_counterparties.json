@@ -1,0 +1,50 @@
+[
+  {
+    "country": "US",
+    "gleif_bics_count": 154,
+    "legal_name": "JPMorgan Chase Bank, National Association",
+    "lei": "7H6GLXDRUGQFU57RNE97",
+    "primary_bic": "CHASUS33XXX",
+    "status": "ACTIVE"
+  },
+  {
+    "country": "DE",
+    "gleif_bics_count": 72,
+    "legal_name": "DEUTSCHE BANK AKTIENGESELLSCHAFT",
+    "lei": "7LTWFZYICNSX8D621K86",
+    "primary_bic": "DEUTDEFFXXX",
+    "status": "ACTIVE"
+  },
+  {
+    "country": "CH",
+    "gleif_bics_count": 36,
+    "legal_name": "UBS AG",
+    "lei": "BFM8T61CT2L1QCEMIK50",
+    "primary_bic": "SBCWGB21XXX",
+    "status": "ACTIVE"
+  },
+  {
+    "country": "US",
+    "gleif_bics_count": 119,
+    "legal_name": "Citibank, National Association",
+    "lei": "E57ODZWZ7FF32TWEFA76",
+    "primary_bic": "CITIUS33XXX",
+    "status": "ACTIVE"
+  },
+  {
+    "country": "GB",
+    "gleif_bics_count": 42,
+    "legal_name": "BARCLAYS BANK PLC",
+    "lei": "G5GSEF7VJP5I7OUK5573",
+    "primary_bic": "BARCGB22XXX",
+    "status": "ACTIVE"
+  },
+  {
+    "country": "GB",
+    "gleif_bics_count": 1882,
+    "legal_name": "HSBC BANK PLC",
+    "lei": "MP6I5ZYZBEU3UXPYFY54",
+    "primary_bic": "MIDLGB22XXX",
+    "status": "ACTIVE"
+  }
+]
